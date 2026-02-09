@@ -1,0 +1,7 @@
+services:
+  pmsfe:
+    image: itsunhospital/healthcheck-app:090226
+    container_name: ielts-app
+    build:
+      context: .
+      dockerfile: ./Dockerfile
